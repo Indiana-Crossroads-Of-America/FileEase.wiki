@@ -1,0 +1,1 @@
+⚠️ Important: Not compatible with shared hosting environments due to advanced configuration requirements. | Support is not provided, as-is, requires manual customization.
