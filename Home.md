@@ -7,7 +7,3 @@ This open-source solution, built with PHP and NGINX, provides an intuitive GUI f
 Key Features:
 * Tracks uploads, enforces restrictions and integrates with Cloudflare for enhanced logging.
 * Handles flagged images through compliance mechanisms.
-
-
-<hr />
-⚠️ Important: Not compatible with shared hosting environments due to advanced configuration requirements.
