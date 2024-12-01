@@ -1,5 +1,3 @@
-# File Sharing Modes  
-
 #### Permanent Sharing  
 - Files are stored indefinitely in a specified directory.  
 - Suitable for scenarios where long-term access to uploaded files is required.  
